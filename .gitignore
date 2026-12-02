@@ -1,0 +1,6 @@
+*.pt
+*.npz
+checkpoints_m5/
+.ipynb_checkpoints/
+__pycache__/
+*.csv.gz
