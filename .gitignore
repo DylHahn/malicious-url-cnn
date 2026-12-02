@@ -1,6 +1,16 @@
+# Model weights and checkpoints (recreate by running the notebooks)
 *.pt
-*.npz
-checkpoints_m5/
+*.pth
+checkpoints*/
+
+# Data (downloaded with kagglehub)
+*.zip
+data/
+
+# Jupyter / Python clutter
 .ipynb_checkpoints/
 __pycache__/
-*.csv.gz
+.DS_Store
+
+# Never commit secrets
+.env
