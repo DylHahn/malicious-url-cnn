@@ -14,3 +14,7 @@ __pycache__/
 
 # Never commit secrets
 .env
+
+# Local backups
+*_backup*.ipynb
+*-Copy*.ipynb
